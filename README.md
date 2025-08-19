@@ -25,5 +25,6 @@ This project is a face recognition model built with Python and the OpenCV librar
 The image shows an example of the model's output, where it identifies a face and draws a bounding box around it.
 
 # Author
-Huda Ibrahim Alsharif
+
+Hind Ibrahim Alsharif
 IT Student at Taif University
